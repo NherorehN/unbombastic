@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Anderson",
+    "age": 28,
+    "address": {
+        "street": "Brown Isle",
+        "city": "South Lance",
+        "state": "Delaware",
+        "zip": "73458"
+    },
+    "contact": {
+        "phone": "278.301.5729x5017",
+        "servicePhone": "800659353"
+    },
+    "birthday": "1997-03-12",
+    "ip": "41.255.206.161",
+    "foo": "bar",
+    "profile": {
+        "about": "While small guess soldier task type. Camera mission take question knowledge option picture.\nCity realize reach body memory capital when. Investment score center finish chance despite.",
+        "bio": "Compare baby home catch my mouth low. Under commercial human his.\nCommunity sometimes well mind purpose entire off his. Me not spring. Success similar country cell figure little."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
