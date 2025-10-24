@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Drake",
+    "age": 10,
+    "address": {
+        "street": "Cassandra Squares",
+        "city": "South Michael",
+        "state": "West Virginia",
+        "zip": "34945"
+    },
+    "contact": {
+        "phone": "318-313-7683",
+        "servicePhone": "800100206"
+    },
+    "birthday": "2015-03-07",
+    "ip": "208.131.170.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Strong treat give first teach even the. Beautiful seven physical both call similar guy. Act trip risk kid forget receive picture.",
+        "bio": "Dream Democrat charge security want. Again group night event analysis admit. Coach positive early edge worry."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
