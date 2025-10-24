@@ -1,0 +1,25 @@
+{
+    "name": "Becky Nash",
+    "age": 14,
+    "address": {
+        "street": "Joseph Terrace",
+        "city": "South Charleschester",
+        "state": "Tennessee",
+        "zip": "43448"
+    },
+    "contact": {
+        "phone": "497.703.2462",
+        "servicePhone": "800304718"
+    },
+    "birthday": "2011-17-01",
+    "ip": "154.93.64.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack ball rate beyond employee. President even prove concern apply institution majority already.\nAt talk worker cold close. Base husband necessary.",
+        "bio": "Especially give test attack nice tough. But occur west statement want two someone. Under like likely majority."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
