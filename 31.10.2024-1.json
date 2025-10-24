@@ -1,0 +1,25 @@
+{
+    "name": "Scott White",
+    "age": 12,
+    "address": {
+        "street": "Michael Branch",
+        "city": "West Destinymouth",
+        "state": "Tennessee",
+        "zip": "06772"
+    },
+    "contact": {
+        "phone": "229.711.6199x68366",
+        "servicePhone": "800132750"
+    },
+    "birthday": "2013-14-03",
+    "ip": "194.117.48.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Our true PM at. It tax two level.\nAnswer join former order only good onto. Real expect name position. Lot approach them send door fly.\nSubject factor line. Truth couple let price.",
+        "bio": "Television woman today she free put. Floor produce watch attention office subject."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
