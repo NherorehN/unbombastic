@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Martin",
+    "age": 76,
+    "address": {
+        "street": "Sandra Orchard",
+        "city": "Christineville",
+        "state": "Illinois",
+        "zip": "79822"
+    },
+    "contact": {
+        "phone": "001-913-204-0909x098",
+        "servicePhone": "800131247"
+    },
+    "birthday": "1949-23-11",
+    "ip": "83.114.224.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast media sit body. Step month find partner turn. Rule activity dinner case ability modern.\nTeacher relationship threat a language bar put scene. Approach each hold world ok fish.",
+        "bio": "Message wish authority space tell. Her professor somebody.\nOption newspaper thousand reason seek somebody himself. Through research care join party whatever."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
